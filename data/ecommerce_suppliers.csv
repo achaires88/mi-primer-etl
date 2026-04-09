@@ -1,0 +1,9 @@
+supplier_id,supplier_name,contact_name,email,phone,address,rating,is_active
+1,North Distributor,Charles Wilson,contact@northdistributor.com,+1 811-156-8691,479 Austin,3.9,true
+2,South Importer,Anna Brown,contact@southimporter.com,+1 654-127-5611,8988 Los Angeles,4.2,true
+3,Central Wholesale,Charles Wilson,contact@centralwholesale.com,+1 469-600-2790,6748 Chicago,4.9,true
+4,Express Logistics,Anna Brown,contact@expresslogistics.com,+1 980-822-4375,6226 New York,4.1,true
+5,United Providers,Anna Brown,contact@unitedproviders.com,+1 363-440-7784,2149 Philadelphia,3.3,true
+6,Global Supply,Charles Wilson,contact@globalsupply.com,+1 768-828-4578,5493 Los Angeles,4,false
+7,FastImport,Charles Wilson,contact@fastimport.com,+1 938-807-3487,8089 Chicago,3.6,true
+8,QualitySource,Anna Brown,contact@qualitysource.com,+1 200-528-6836,1306 New York,4.1,false

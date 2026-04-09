@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,location,capacity_units,current_occupancy,manager_name
+1,Warehouse 1,New York,27481,59,David Williams
+2,Warehouse 2,Los Angeles,89703,54,Martin Davis
+3,Warehouse 3,Chicago,89514,59,Laura Johnson
+4,Warehouse 4,Houston,71077,87,Sophie Brown
+5,Warehouse 5,Phoenix,49163,85,Laura Johnson
